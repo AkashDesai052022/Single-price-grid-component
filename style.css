@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: "Karla", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E6EFF6;
+    padding: 1.5rem; 
+}
+
+.card {
+    max-width: 635px; 
+    width: 100%;
+    background-color: white;
+    border-radius: 8px; 
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+}
+
+/* --- Top Section --- */
+.top-section {
+    padding: 2.5rem; 
+}
+
+.top-section h2 {
+    color: #2BB3B1;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.top-section h3 {
+    color: #C0DF33; 
+    margin-bottom: 1rem;
+    font-size: 1.125rem;
+}
+
+.top-section p {
+    color: #98A6BD;
+    line-height: 1.6;
+}
+
+/* --- Bottom Section Container --- */
+.bottom-section {
+    display: flex;
+    flex-direction: column; 
+}
+
+/* --- Bottom Left & Right Shared Styles --- */
+.bottom-left,
+.bottom-right {
+    width: 100%;
+    padding: 2.5rem;
+    color: white;
+}
+
+/* --- Bottom Left Specifics --- */
+.bottom-left {
+    background-color: #2BB3B1;
+}
+
+.bottom-left h2 {
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+}
+
+.pricing {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+#price {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-right: 0.75rem;
+}
+
+#months {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 1rem;
+}
+
+.bottom-left p {
+    margin-bottom: 1.5rem;
+}
+
+button {
+    background-color: #C0DF33;
+    width: 100%;
+    padding: 1rem;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #ABCC1F; 
+     transform: scale(1.02);
+}
+
+/* --- Bottom Right Specifics --- */
+.bottom-right {
+    background-color: #4ABebd; 
+}
+
+.bottom-right h2 {
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+}
+
+.bottom-right ul {
+    list-style: none;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.bottom-right li {
+    margin-bottom: 0.25rem;
+}
+
+/* --- DESKTOP VIEW --- */
+@media (min-width: 600px) {
+    .bottom-section {
+        flex-direction: row; /* Switch to side-by-side */
+    }
+
+    .bottom-left,
+    .bottom-right {
+        width: 50%; /* Share the space equally */
+    }
+}
